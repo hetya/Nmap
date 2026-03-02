@@ -19,6 +19,7 @@ FT_Nmap performs these scans using **raw sockets**, enabling direct control over
 | XMAS      | Sends FIN, PSH, URG flags                 |
 | ACK       | Used to map firewall rules                |
 | UDP       | Sends UDP packet, waits for ICMP response |
+
 Each technique interacts differently with the service and firewall configurations, providing multiple strategies for detecting port states.
 
 ## ⚙️ Options
